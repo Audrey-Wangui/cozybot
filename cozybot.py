@@ -4,7 +4,7 @@ import pandas as pd
 df = pd.read_csv("cozy_data.csv")
 # print(df)
 
-print("Cozybot: Hello there, I am your Crochet assistance bot. Ask me about any symptoms.")
+print("Cozybot: Hello there, I am your Crochet assistance bot. Ask me any question.")
 
 
 while True:
